@@ -1,0 +1,21 @@
+:root { --brand: #4f46e5; --dark: #172033; --muted: #667085; --light: #f5f7fb; }
+body { background: var(--light); color: var(--dark); font-family: Arial, sans-serif; }
+.navbar-brand { font-weight: 800; letter-spacing: .2px; }
+.btn-brand { background: var(--brand); color: #fff; border: 0; }
+.btn-brand:hover { background: #3730a3; color: #fff; }
+.page-wrap { max-width: 1200px; margin: auto; padding: 28px 16px; }
+.panel { background: #fff; border: 1px solid #e8eaf0; border-radius: 14px; padding: 20px; }
+.stat-card { background: #fff; border: 1px solid #e8eaf0; border-radius: 14px; padding: 20px; height: 100%; }
+.stat-number { font-size: 2rem; font-weight: 800; }
+.product-card { border: 1px solid #e8eaf0; border-radius: 14px; overflow: hidden; height: 100%; background: #fff; }
+.product-card img { width: 100%; height: 190px; object-fit: cover; background: #eef0f5; }
+.product-card .card-body { padding: 16px; }
+.category-pill { border-radius: 30px; }
+.form-card { max-width: 520px; margin: 40px auto; }
+.table-responsive { border-radius: 12px; }
+footer { color: var(--muted); padding: 25px 0; text-align: center; }
+@media (max-width: 576px) {
+  .page-wrap { padding: 18px 12px; }
+  .product-card img { height: 160px; }
+  .stat-number { font-size: 1.6rem; }
+}
